@@ -29,4 +29,13 @@ body.cover{
 
 .p1 {
 	background-color: rgb(16, 100, 72);
+	.choice1 {
+		margin-top: 40px;
+		color:aliceblue
+	}
+	.choice2 {
+		margin-top: 40px;
+		color:rgb(103, 173, 234)
+	}
 }
+
