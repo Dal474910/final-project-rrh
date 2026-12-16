@@ -189,6 +189,7 @@ font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .p10{
+	background-color: rgb(54, 162, 196);
 	.choice1 {
 		margin-top: 40px;
 		color:aliceblue
@@ -211,48 +212,18 @@ font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 	}
 }
 .p11{
-	.choice1 {
-		margin-top: 40px;
-		color:aliceblue
-		a:link{
-		color: rgb(210, 210, 244);}
-		a:visited{
-		color: rgb(183, 25, 25);}
-		a:hover{
-			color: white;}
-	}
-	.choice2 {
-		margin-top: 40px;
-		color:rgb(103, 173, 234)
-		a:link{
-		color: blue;}
-		a:visited{
-		color: rgb(183, 25, 25);}
-		a:hover{
-			color: white;}
-	}
+	background-color: rgb(123, 64, 111);
+	
 }
 
 .p12{
-	.choice1 {
-		margin-top: 40px;
-		color:aliceblue
-		a:link{
-		color: rgb(210, 210, 244);}
-		a:visited{
-		color: rgb(183, 25, 25);}
-		a:hover{
-			color: white;}
+	background-color: rgb(61, 1, 93);
+	.story {
+		color:aliceblue; 
 	}
-	.choice2 {
-		margin-top: 40px;
-		color:rgb(103, 173, 234)
-		a:link{
-		color: blue;}
-		a:visited{
-		color: rgb(183, 25, 25);}
-		a:hover{
-			color: white;}
+	.end {
+		font-size: 60px;
+		color:aquamarine;
 	}
 }
 
@@ -277,5 +248,14 @@ font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 		color: rgb(183, 25, 25);}
 		a:hover{
 			color: white;}
+	}
+}
+
+.p14 {
+	background-color:rgb(82, 0, 0);
+	.story {
+		color:black;
+		box-shadow: 0 0 90px 30px rgb(100, 28, 28) inset;
+		text-align: center;
 	}
 }
