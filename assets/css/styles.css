@@ -32,10 +32,104 @@ body.cover{
 	.choice1 {
 		margin-top: 40px;
 		color:aliceblue
+		a:link{
+		color: rgb(210, 210, 244);}
+		a:visited{
+		color: rgb(183, 25, 25);}
+		a:hover{
+			color: white;}
 	}
 	.choice2 {
 		margin-top: 40px;
 		color:rgb(103, 173, 234)
+		a:link{
+		color: blue;}
+		a:visited{
+		color: rgb(183, 25, 25);}
+		a:hover{
+			color: white;}
+	}
+}
+.p2 {
+	background-color: rgb(52, 187, 240);
+	.choice1 {
+		margin-top: 40px;
+		color:aliceblue
+		a:link{
+		color: rgb(210, 210, 244);}
+		a:visited{
+		color: rgb(183, 25, 25);}
+		a:hover{
+			color: white;}
+	}
+	.choice2 {
+		margin-top: 40px;
+		color:rgb(103, 173, 234)
+		a:link{
+		color: blue;}
+		a:visited{
+		color: rgb(183, 25, 25);}
+		a:hover{
+			color: white;}
 	}
 }
 
+.p3{
+background-color:rgb(185, 143, 88);
+}
+
+.p4{
+background-color: black;	
+color: white;
+font-size: 40px;
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.p5{
+	background-color: rgb(87, 187, 154);
+	.choice1 {
+		margin-top: 40px;
+		color:aliceblue
+		a:link{
+		color: rgb(210, 210, 244);}
+		a:visited{
+		color: rgb(183, 25, 25);}
+		a:hover{
+			color: white;}
+	}
+	.choice2 {
+		margin-top: 40px;
+		color:rgb(103, 173, 234)
+		a:link{
+		color: blue;}
+		a:visited{
+		color: rgb(183, 25, 25);}
+		a:hover{
+			color: white;}
+	}
+}
+
+.p8{
+	background-color: rgb(64, 26, 123);
+	color:rgb(178, 114, 237);
+	.choice1 {
+		margin-top: 40px;
+		color:aliceblue
+		a:link{
+		color: rgb(210, 210, 244);}
+		a:visited{
+		color: rgb(183, 25, 25);}
+		a:hover{
+			color: white;}
+	}
+	.choice2 {
+		margin-top: 40px;
+		color:rgb(103, 173, 234)
+		a:link{
+		color: blue;}
+		a:visited{
+		color: rgb(183, 25, 25);}
+		a:hover{
+			color: white;}
+	}
+}
